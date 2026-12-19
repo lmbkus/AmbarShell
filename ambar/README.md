@@ -1,71 +1,78 @@
-<h1 align="center">ambar</h1>
-<p align="center">Un escritorio para Arch Linux con Hyprland y Quickshell, de <a href="https://github.com/lmbkus">@lmbkus</a>.</p>
-<p align="center"><strong>Español</strong> · <a href="README.en.md">English</a></p>
+# ambar
 
-[![Vista del notch abierto sobre el fondo de la ciudad](media/overview.jpg)](media/ambar.mp4)
+Español · [English](README.en.md) · [Ver el video de 24 segundos](media/ambar.mp4)
 
-<p align="center"><a href="media/ambar.mp4">Video · 24 s</a> · <a href="docs/es/install.md">Instalación</a> · <a href="docs/es/shortcuts.md">Atajos</a> · <a href="docs/es/README.md">Guías</a> · <a href="docs/es/troubleshooting.md">Soluciones</a></p>
+Estos son mis dotfiles para Hyprland en Arch Linux. La barra, el notch y los ajustes están hechos con Quickshell.
 
-La primera ventana se abre a la izquierda y las siguientes se apilan a la derecha. Con un clic en el reloj podés controlar la música, grabar una nota de voz o cambiar el fondo sin mover tus ventanas. Cada espacio de trabajo puede tener su propia distribución.
+Quería tener el editor de un lado y poder abrir un par de terminales del otro sin acomodar las ventanas a mano. Por eso dejé **Master** como distribución inicial. Abrí primero el editor y después las terminales. El editor se queda a la izquierda y las terminales se van apilando a la derecha.
 
-| [Colores individuales](docs/es/customize.md) | [Notas de voz](docs/es/desktop.md#notas-de-voz) |
-| :---: | :---: |
-| ![Siete controles de color en Details](media/details.jpg) | ![Grabación de voz desde el notch](media/voice.jpg) |
-| [**Menú de sesión**](docs/es/desktop.md#sesión) | [**Acceso con SDDM**](docs/es/sddm.md) |
-| ![Acciones de bloqueo, salida, reinicio y apagado](media/session.jpg) | ![Campo de contraseña sobre las flores rojas](media/login.jpg) |
+[![Escritorio de ambar con el fondo del puente y el notch abierto](media/overview.jpg)](media/ambar.mp4)
 
-Las imágenes y el video muestran los componentes QML con datos de ejemplo. [Qué se probó en la primera edición](docs/es/releases/1.0.0-checks.md).
+El reloj es la parte de la barra que más cosas hace. Un clic abre el notch, el botón del medio pausa la música y la rueda cambia el volumen. Si hacés clic derecho, vas directo a los fondos. Al abrir el notch, las ventanas quedan donde estaban.
+
+## El tema
+
+Dejé el puente como fondo inicial. Si querés probar los otros tres, abrí la galería con **Super + P**. También podés guardar tus imágenes en `~/Pictures/Wallpapers/`.
+
+| [Bridge](ambar/bridge.webp) | [Dahlias](ambar/dahlias.webp) | [Ink](ambar/ink.webp) | [Crimson](ambar/crimson.webp) |
+| --- | --- | --- | --- |
+| ![Puente de noche](ambar/bridge.webp) | ![Dalias rojas](ambar/dahlias.webp) | ![Retrato en blanco y negro](ambar/ink.webp) | ![Ilustración sobre fondo rojo](ambar/crimson.webp) |
+
+Por defecto, los colores cambian con el fondo. Si te gustó cómo quedó una combinación y querés conservarla, abrí los ajustes con **Super + coma** y elegí una [paleta](docs/es/palettes.md) en la página **8**. Kitty, Dolphin y Fastfetch usan esos colores también.
+
+En la página **9** podés cambiar una sola cosa. Por ejemplo, para dejar el borde de la ventana activa de un violeta liso, poné `#bc94ff` en **Focused border** y **Gradient end**. Guardá con **Ctrl + S**. Si después te arrepentís, la **A** de cada fila vuelve a tomar el color de la paleta.
+
+| [Ajustes de color](docs/es/customize.md#detalles) | [Menú de sesión](docs/es/desktop.md#sesión) |
+| --- | --- |
+| ![Colores individuales de bordes, reloj y lanzador](media/details.jpg) | ![Opciones para bloquear, salir, reiniciar o apagar](media/session.jpg) |
 
 ## Instalación
 
-La versión 1.0.0 toma como referencia Hyprland 0.57.2 con configuración Lua y Quickshell 0.3.2. La barra y los paneles usan la pantalla principal. El teclado inicial es US.
+Esta primera versión, `1.0.0`, usa la configuración en Lua de Hyprland. La referencia es Hyprland 0.57.2 y Quickshell 0.3.2. La barra aparece en la pantalla principal y el teclado arranca en `us`.
 
-> [!IMPORTANT]
-> Hacé una copia de tus archivos personales y comprobá que podés iniciar sesión desde una consola de texto. El instalador gestiona `~/.config/hypr/hyprland.lua` y `~/.config/ambar/` e integra otras aplicaciones. Revisá [qué archivos cambia](docs/es/install.md#archivos-y-copias) antes de continuar.
-
-Descargá el proyecto desde **Code → Download ZIP** o clonalo con Git. Abrí la carpeta que contiene `install.sh`. Usá tu cuenta habitual, sin `sudo`. Para aplicar los cambios, guardá tu trabajo y salí de Hyprland.
-
-| Si ya tenés las dependencias | Si te faltan paquetes en Arch al día |
-| --- | --- |
-| Ejecutá `bash install.sh --check`. Si el plan es correcto, seguí con `bash install.sh --files-only`. | Revisá [los paquetes](docs/es/dependencies.md) y ejecutá `bash install.sh --packages`. Pacman te pide permisos para instalarlos. |
-
-Guardá la ruta de **Backup**. Elegí Hyprland en tu pantalla de acceso o ejecutá `start-hyprland` desde una consola de texto. El [tema de SDDM](docs/es/sddm.md) se instala por separado.
-
-## Para empezar
-
-**Super** es la tecla de Windows. Buscá cualquier combinación con **Super + F1**.
-
-| Acción | Atajo |
-| --- | --- |
-| Abrir Kitty, el lanzador o Dolphin | Super + Enter · Super + D · Super + O |
-| Abrir el notch o la bandeja de notificaciones | Super + Shift + A · Super + Shift + N |
-| Cambiar entre Master, Dwindle y Monocle | Super + Tab |
-| Elegir otro fondo o volver a Bridge | Super + P · Super + Ctrl + P |
-| Iniciar o guardar una nota de voz | Super + Alt + V |
-| Abrir la carpeta de notas de voz | Super + Alt + Shift + V |
-| Grabar pantalla o región y detener la grabación | Super + Shift + R · Super + Alt + R |
-| Bloquear o abrir el menú de sesión | Super + X · Super + Escape |
-
-### Hacer que el borde activo tenga un solo color
-
-Abrí **Settings** con **Super + coma** y pulsá **9**. En **Details**, escribí el mismo valor, por ejemplo `#bc94ff`, en **Focused border** y **Gradient end**. Guardá con **Ctrl + S**. Para recuperar el color de la paleta, elegí **A** en ambos campos y volvé a guardar.
-
-Con **8** podés elegir entre [64 paletas](docs/es/palettes.md) o seguir el fondo. [Dolphin y Fastfetch](docs/es/apps.md) también usan la paleta. Los ajustes individuales del borde se mantienen al cambiar de fondo.
-
-### Guardar una nota y limpiar las notificaciones
-
-En **Overview → Voice**, hablá y pulsá **Save**. Vas a encontrar el archivo en `~/Music/Voice Notes/`. Elegí FLAC u Opus en **Settings → Recording**. Para vaciar los avisos activos y recientes, abrí **Inbox → Clear all → Confirm**. **Dismiss** conserva el historial.
-
-## Volver a tu configuración anterior
-
-Fuera de Hyprland, verificá la copia con `cat "${XDG_CONFIG_HOME:-$HOME/.config}/ambar/backup"`. Si es la correcta, ejecutá este comando con tu usuario habitual.
+Antes de instalar, guardá una copia de tus dotfiles y asegurate de que podés entrar por una consola de texto. El instalador reemplaza `~/.config/hypr/hyprland.lua`, gestiona `~/.config/ambar/` y puede modificar la configuración de Bash, Kitty y los editores. [Acá está la lista de archivos](docs/es/install.md#archivos-y-copias).
 
 ```bash
-python3 "${XDG_CONFIG_HOME:-$HOME/.config}/ambar/restore.py"
+git clone https://github.com/lmbkus/AmbarShell.git
+cd AmbarShell/ambar
 ```
 
-Se conservan los paquetes, las preferencias y las grabaciones. [Recuperación paso a paso](docs/es/install.md#restaurar) · [Revertir SDDM](docs/es/sddm.md#volver-al-tema-anterior)
+Si ya tenés las dependencias, corré `bash install.sh --check` para revisar el plan. Si querés probar la instalación y la vuelta atrás en una carpeta temporal, usá `python3 tests/simulate.py`.
 
-## Más información
+Para instalar, guardá lo que tengas abierto, salí de Hyprland y volvé a la carpeta donde está `install.sh` desde la consola. Elegí **una** opción y ejecutala con tu usuario habitual.
 
-[Manual completo](docs/es/README.md) · [Privacidad](docs/es/privacy.md) · [Comandos](docs/es/commands.md) · [Contribuir](CONTRIBUTING.es.md) · [Cambios](CHANGELOG.es.md)
+| Si ya tenés los paquetes | Si te faltan [paquetes](packages.txt) y tenés Arch al día |
+| --- | --- |
+| `bash install.sh --files-only` | `bash install.sh --packages` |
+
+Anotá la ruta que aparece junto a **Backup**. Después elegí Hyprland al iniciar sesión o ejecutá `start-hyprland` desde la consola. Si algo falla, acá tenés [cómo recuperar tu configuración](docs/es/install.md#restaurar).
+
+## Una vez adentro
+
+Si te olvidás de algún atajo, **Super + F1** abre un buscador. Super es la tecla de Windows.
+
+| Atajo | Acción |
+| --- | --- |
+| Super + Enter | Abrir Kitty |
+| Super + D | Buscar una aplicación |
+| Super + O | Abrir Dolphin |
+| Super + Tab | Cambiar entre Master, Dwindle y Monocle en este espacio |
+| Super + Shift + A | Abrir o cerrar el notch |
+| Super + Shift + N | Ver las notificaciones |
+| Super + Alt + V | Empezar o guardar una nota de voz |
+| Super + Shift + R | Grabar la pantalla o una región |
+| Super + Escape | Abrir el menú de sesión |
+
+Las notas de voz quedan en `~/Music/Voice Notes/` y podés abrir esa carpeta con **Super + Alt + Shift + V**.
+
+En la bandeja de notificaciones, **Dismiss** conserva el historial. Para vaciarlo también, elegí **Clear all → Confirm**.
+
+## Pantalla de inicio de sesión
+
+![Tema de SDDM con las dalias rojas y el campo de contraseña](media/login.jpg)
+
+Para SDDM dejé las flores fijas, así que podés cambiar el fondo del escritorio sin tocar la pantalla de inicio. El tema es opcional y se instala aparte. [Acá podés probarlo antes de activarlo](docs/es/sddm.md#probar-sin-activar). Para bloquear una sesión abierta usá **Super + X**.
+
+Las capturas y el video se hicieron con los componentes QML y datos de ejemplo. [Pruebas de esta versión y qué falta comprobar en una sesión real](docs/es/releases/1.0.0-checks.md).
+
+[Manual](docs/es/README.md) · [Todos los atajos](docs/es/shortcuts.md) · [Problemas frecuentes](docs/es/troubleshooting.md) · [Contribuir](CONTRIBUTING.es.md) · [Cambios](CHANGELOG.es.md) · [@lmbkus](https://github.com/lmbkus)
