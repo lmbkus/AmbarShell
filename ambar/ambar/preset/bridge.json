@@ -1,0 +1,15 @@
+{
+  "bg": "#12101d",
+  "panel": "#211d32",
+  "line": "#3e385c",
+  "fg": "#eae7f9",
+  "soft": "#cbc5e7",
+  "dim": "#a19bbf",
+  "amber": "#b3a9ed",
+  "ember": "#e0bed2",
+  "peach": "#bfb4f6",
+  "green": "#96dc99",
+  "gold": "#f5cd72",
+  "coral": "#f9827e",
+  "muted": "#645b8f"
+}
