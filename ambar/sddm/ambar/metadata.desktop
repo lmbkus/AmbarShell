@@ -1,0 +1,11 @@
+[SddmGreeterTheme]
+Name=ambar
+Description=Red flowers, a quiet clock and a compact login
+Author=lmbkus
+Website=https://github.com/lmbkus
+Type=sddm-theme
+Version=1.0.0
+MainScript=Main.qml
+Theme-Id=ambar
+Theme-API=2.0
+QtVersion=6
