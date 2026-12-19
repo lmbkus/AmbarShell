@@ -34,7 +34,7 @@ luac -p ambar/init.lua
 lua tests/layout.lua
 ```
 
-Con las dependencias del escritorio disponibles, probá `python3 tests/simulate.py` en un entorno temporal y `bash install.sh --check` en Arch. La prueba automática de instalación de paquetes usa comandos simulados. Revisá [el flujo de integración](.github/workflows/checks.yml) y [la lista de comprobación en el escritorio](docs/es/testing.md#pruebas-en-el-escritorio).
+Con las dependencias del escritorio disponibles, probá `python3 tests/simulate.py` en un entorno temporal y `bash install.sh --check` en Arch. La prueba automática de instalación de paquetes usa comandos simulados. Revisá el flujo de integración (`.github/workflows/checks.yml`) y [la lista de comprobación en el escritorio](docs/es/testing.md#pruebas-en-el-escritorio).
 
 ## Antes de proponer un cambio
 

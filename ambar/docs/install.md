@@ -27,13 +27,12 @@ mkdir -p "$HOME/Projects" &&
 
 ### From Git
 
-Copy the HTTPS clone URL from **Code → HTTPS**. The following commands prompt for that URL and use Git to create a new checkout. Use a free destination and keep the printed path for your next login.
+Use an unused destination. The installer lives in the `ambar/` subdirectory.
 
 ```bash
-read -r -p 'HTTPS URL > ' repo &&
-  mkdir -p "$HOME/Projects" &&
-  git clone -- "$repo" "$HOME/Projects/ambar" &&
-  cd "$HOME/Projects/ambar" &&
+mkdir -p "$HOME/Projects" &&
+  git clone https://github.com/lmbkus/AmbarShell.git "$HOME/Projects/AmbarShell" &&
+  cd "$HOME/Projects/AmbarShell/ambar" &&
   pwd
 ```
 

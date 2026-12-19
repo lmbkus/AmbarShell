@@ -21,13 +21,12 @@ mkdir -p "$HOME/Projects" &&
   pwd
 ```
 
-Si preferís Git, copiá la URL de **Code → HTTPS** y pegala cuando te la pida este bloque. Necesitás Git y un destino libre en `~/Projects/ambar`.
+Si preferís Git, usá un destino libre. El instalador está en la subcarpeta `ambar/`.
 
 ```bash
-read -r -p 'HTTPS URL > ' repo &&
-  mkdir -p "$HOME/Projects" &&
-  git clone -- "$repo" "$HOME/Projects/ambar" &&
-  cd "$HOME/Projects/ambar" &&
+mkdir -p "$HOME/Projects" &&
+  git clone https://github.com/lmbkus/AmbarShell.git "$HOME/Projects/AmbarShell" &&
+  cd "$HOME/Projects/AmbarShell/ambar" &&
   pwd
 ```
 

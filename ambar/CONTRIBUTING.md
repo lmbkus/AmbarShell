@@ -40,7 +40,7 @@ Install FFmpeg with ffprobe to run the synthetic audio test on Linux. The test g
 
 For a separate installation rehearsal with real desktop dependencies, use `python3 tests/simulate.py`. The [practice run](docs/install.md#practice-run) uses an isolated temporary home and prints four checks. The package-route test in the Python suite uses command recorders for both sudo and Python.
 
-Run `bash install.sh --check` on an Arch desktop with the runtime packages present. Review [the CI workflow](.github/workflows/checks.yml) for the automated checks.
+Run `bash install.sh --check` on an Arch desktop with the runtime packages present. Review the CI workflow (`.github/workflows/checks.yml`) for the automated checks.
 
 ## Check a live session
 

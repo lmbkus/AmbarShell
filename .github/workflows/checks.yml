@@ -1,0 +1,42 @@
+name: Checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  desktop:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: ambar
+    env:
+      PYTHONPATH: ${{ github.workspace }}/ambar/ambar
+      QT_QPA_PLATFORM: offscreen
+      QT_QUICK_BACKEND: software
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Install test dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y lua5.4 libegl1 libgl1 libxkbcommon0 python3-venv ffmpeg
+          python3 -m venv .venv
+          .venv/bin/pip install Pillow "PySide6-Essentials>=6.9,<7"
+      - name: Check Bash, Lua and Python
+        run: |
+          bash -n install.sh
+          bash -n ambar/prompt.bash
+          bash -n ambar/menu.bash
+          luac5.4 -p hyprland.lua
+          luac5.4 -p ambar/init.lua
+          lua5.4 tests/layout.lua
+          .venv/bin/python -m compileall -q ambar install.py
+      - name: Run unit and offscreen tests
+        run: .venv/bin/python -B -m unittest discover -v -s tests
