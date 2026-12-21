@@ -1,54 +1,52 @@
-# Ambar
+# AmbarShell
 
-**Arch Linux · Hyprland · Quickshell** &nbsp; [English](README.en.md) · [Guía de instalación](docs/es/README.md) · [Atajos](ambar/shortcuts.txt) · [Ver la demostración](ambar/media/ambar.mp4)
+**Arch Linux · Hyprland · Quickshell**
 
-![Escritorio de Ambar con el calendario abierto](media/overview.jpg)
+[English](README.en.md) · [Documentación](docs/es/README.md) · [Atajos](ambar/shortcuts.txt) · [Demostración](ambar/media/ambar.mp4)
 
-En una pantalla de 1024 × 768 se nota cada barra que queda abierta. Por eso junté la música, el calendario y los controles rápidos en el reloj de arriba, y dejé los bordes para las cosas que uso de a ratos.
+![AmbarShell](media/overview.jpg)
 
-Cuando programo, abro el editor y dos terminales. **Grid** deja el editor a la izquierda y apila las terminales a la derecha. Si abro una cuarta ventana, las cuatro pasan a ocupar el mismo espacio. Con **Super + Tab** puedo pasar a Master, Dwindle o Monocle.
+AmbarShell es una interfaz de escritorio para Hyprland, diseñada con Quickshell.
 
-## Una vuelta por el escritorio
+## Características
 
-| Para… | Usá |
-| --- | --- |
-| Abrir una terminal o buscar una aplicación | **Super + Enter** o **Super + D** |
-| Ver qué está sonando | **Super + Y** |
-| Consultar el calendario | **Super + F7** |
-| Anotar algo o dibujar | **Super + Alt + ←** |
-| Cambiar el fondo | **Super + P** |
-| Elegir una paleta o ajustar los bordes | **Super + ,** |
-| Buscar un atajo | **Super + F1** |
+- Notch interactivo con multimedia, calendario y controles rápidos.
+- Paneles laterales con Notepad, Paint y Activity.
+- Diseños de ventanas Grid, Master, Dwindle y Monocle.
+- Paletas dinámicas, fondos de pantalla y ajustes visuales.
+- Centro de notificaciones y controles del sistema.
 
-El bloc de la izquierda guarda lo que escribís mientras la shell sigue abierta. Podés pasar a Paint, cerrar el panel y volver al texto. Si querés conservarlo después de cerrar sesión, usá el botón de copiar.
+![Notepad](media/notepad.png)
 
-[![Vista previa del bloc de notas con la paleta del puente](media/notepad.png)](media/notepad.png)
+## Instalación
 
-El color de los laterales sigue la paleta activa. Podés dejar que cambie con el fondo o elegir una combinación fija en Ajustes. Estos son los cuatro fondos que vienen con Ambar.
-
-| [Bridge](ambar/bridge.webp) | [Dahlias](ambar/dahlias.webp) | [Ink](ambar/ink.webp) | [Crimson](ambar/crimson.webp) |
-| --- | --- | --- | --- |
-| ![Puente de noche](ambar/bridge.webp) | ![Dalias rojas](ambar/dahlias.webp) | ![Retrato en blanco y negro](ambar/ink.webp) | ![Ilustración sobre rojo](ambar/crimson.webp) |
-
-## Instalación en Arch Linux
-
-**Hacé una copia de tus dotfiles antes de empezar.** La instalación completa reemplaza la configuración de Hyprland y modifica archivos de Bash, Kitty, Vim y Neovim. Si ya usás Ambar y querés conservar tu Lua, seguí la [guía de actualización y restauración](docs/es/README.md).
-
-Con Arch actualizado y Git instalado, ejecutá estos comandos desde tu usuario habitual.
+Requiere Arch Linux actualizado y Git. **Realizá una copia de tus dotfiles antes de instalar.**
 
 ```bash
 git clone https://github.com/lmbkus/AmbarShell.git
 cd AmbarShell
 bash install.sh --deps-only
 bash install.sh --check
-```
-
-El paso con `--deps-only` instala los [paquetes](packages.txt) que falten. `--check` muestra qué archivos cambiarían. Si la comprobación termina bien y estás de acuerdo con la lista, ejecutá lo siguiente.
-
-```bash
 bash install.sh --files-only
 ```
 
-Anotá la ruta del respaldo, cerrá sesión y elegí Hyprland. El [tema de SDDM con las flores](docs/es/sddm.md) se instala aparte. Para bloquear una sesión abierta usá **Super + X**.
+Revisá los archivos que se reemplazarán antes de confirmar. Conservá la ruta del respaldo, cerrá sesión y seleccioná Hyprland.
 
-[Historial](CHANGELOG.md) · [Cómo contribuir](CONTRIBUTING.md) · [Créditos](CREDITS.md)
+## Atajos principales
+
+| Acción | Atajo |
+| --- | --- |
+| Terminal | Super + Enter |
+| Aplicaciones | Super + D |
+| Notch | Super + Shift + A |
+| Notepad / Paint | Super + Alt + → |
+| Activity | Super + Alt + ← |
+| Fondos | Super + P |
+| Ajustes | Super + , |
+| Ayuda | Super + F1 |
+
+## Documentación
+
+[Instalación, actualización y restauración](docs/es/README.md) · [SDDM opcional](docs/es/sddm.md) · [Dependencias](packages.txt)
+
+[Historial](CHANGELOG.md) · [Contribuir](CONTRIBUTING.md) · [Créditos](CREDITS.md)
