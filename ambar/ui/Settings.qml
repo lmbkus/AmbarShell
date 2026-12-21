@@ -704,11 +704,12 @@ Item {
                 sourceComponent: Item {
                     id: library
                     readonly property var names: Object.keys(ui.catalog)
-                    readonly property var groups: ["Warm", "Coral", "Rose", "Violet", "Blue", "Aqua", "Leaf", "Stone", "Velvet", "Coast", "Neon", "Dusk"]
+                    readonly property var groups: ["Warm", "Coral", "Rose", "Violet", "Blue", "Aqua", "Leaf", "Stone", "Velvet", "Coast", "Neon", "Dusk", "Classics"]
                     property string family: ui.catalog[ui.selected]?.group || "Warm"
 
                     Grid {
-                        columns: 6
+                        id: familyGrid
+                        columns: 7
                         spacing: 4
                         Repeater {
                             model: library.groups
@@ -717,7 +718,7 @@ Item {
                                 required property string modelData
                                 objectName: "family-" + modelData
                                 readonly property bool current: modelData === library.family
-                                width: 92.6
+                                width: (library.width - (familyGrid.columns - 1) * familyGrid.spacing) / familyGrid.columns
                                 height: 31
                                 radius: 10
                                 color: current ? ui.accent : tabHit.containsMouse ? ui.base.line : ui.base.panel
