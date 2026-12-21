@@ -8,6 +8,8 @@ Hyprland + Quickshell · Arch Linux
 
 ![Notepad](media/notepad.png)
 
+![Activity](media/activity.jpg)
+
 ## Instalación
 
 ```sh
