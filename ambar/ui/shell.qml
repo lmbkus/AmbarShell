@@ -385,25 +385,33 @@ ShellRoot {
                 gallery.running = false;
         }
     }
+    Timer {
+        id: galleryUpdate
+        interval: 200
+        onTriggered: gallery.publishPartial()
+    }
     Process {
         id: gallery
         property var batch: []
-        property bool complete: false
+        property var previous: []
         command: ["python3", root.base + "theme.py"]
+        function publishPartial() {
+            if (!batch.length) return;
+            const seen = new Set(batch.map(item => item.path));
+            front.replaceCards(batch.concat(previous.filter(item => !seen.has(item.path))));
+        }
         onExited: (code, status) => {
-            complete = code === 0 && status === 0;
-            if (complete) front.replaceCards(batch.slice());
+            galleryUpdate.stop();
+            if (code === 0 && status === 0) front.replaceCards(batch.slice());
+            else publishPartial();
             batch = [];
+            previous = [];
         }
         stdout: SplitParser {
             onRead: line => {
                 try {
-                    const pic = JSON.parse(line);
-                    gallery.batch.push(pic);
-                    if (pic.live && front.liveMode && (!front.matches.length || gallery.batch.length % 4 === 0) ||
-                            !front.cards.length && (gallery.batch.length === 4 && !root.info.live || gallery.batch.length === 64 ||
-                            gallery.batch.length > 4 && pic.path === root.info.path))
-                        front.replaceCards(gallery.batch.slice());
+                    gallery.batch.push(JSON.parse(line));
+                    if (!galleryUpdate.running) galleryUpdate.start();
                 } catch (e) {
                     console.warn("Image unavailable", e);
                 }
@@ -621,10 +629,9 @@ ShellRoot {
             onMedia: (action, value) => root.music(action, value)
             onScan: resume => {
                 stopScan.stop();
-                if (resume && cards.length && !gallery.running && gallery.complete) return;
                 if (!gallery.running) {
-                    gallery.complete = false;
                     gallery.batch = [];
+                    gallery.previous = cards.slice();
                     gallery.running = true;
                 }
             }
