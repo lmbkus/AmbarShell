@@ -11,12 +11,9 @@ permissions:
 jobs:
   desktop:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
-    defaults:
-      run:
-        working-directory: ambar
+    timeout-minutes: 15
     env:
-      PYTHONPATH: ${{ github.workspace }}/ambar/ambar
+      PYTHONPATH: ${{ github.workspace }}/ambar
       QT_QPA_PLATFORM: offscreen
       QT_QUICK_BACKEND: software
     steps:
@@ -36,7 +33,9 @@ jobs:
           bash -n ambar/menu.bash
           luac5.4 -p hyprland.lua
           luac5.4 -p ambar/init.lua
-          lua5.4 tests/layout.lua
+          lua5.4 ambar/tests/layout.lua
           .venv/bin/python -m compileall -q ambar install.py
-      - name: Run unit and offscreen tests
+      - name: Run installer and release tests
         run: .venv/bin/python -B -m unittest discover -v -s tests
+      - name: Run desktop and offscreen tests
+        run: .venv/bin/python -B -m unittest discover -v -s ambar/tests

@@ -1,6 +1,6 @@
 # Ambar
 
-**Arch Linux · Hyprland · Quickshell** &nbsp; [Español](README.md) · [Setup guide](docs/README.md) · [Keybindings](ambar/shortcuts.txt)
+**Arch Linux · Hyprland · Quickshell** &nbsp; [Español](README.md) · [Setup guide](docs/README.md) · [Keybindings](ambar/shortcuts.txt) · [Watch the demo](ambar/media/ambar.mp4)
 
 ![Ambar desktop with the calendar open](media/overview.jpg)
 
@@ -16,7 +16,6 @@ My usual setup is an editor and two terminals. **Grid** keeps the editor on the 
 | See what's playing | **Super + Y** |
 | Open the calendar | **Super + F7** |
 | Jot something down or sketch | **Super + Alt + ←** |
-| Check processes and startup apps | **Super + Alt + →** |
 | Pick a wallpaper | **Super + P** |
 | Choose a palette or adjust window borders | **Super + ,** |
 | Look up a shortcut | **Super + F1** |
