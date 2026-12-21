@@ -1,78 +1,46 @@
-# ambar
+# Ambar
 
-Español · [English](README.en.md) · [Ver el video de 24 segundos](ambar/media/ambar.mp4)
+[English](README.en.md) · [Instalación y uso](docs/es/README.md) · [SDDM](docs/es/sddm.md)
 
-Estos son mis dotfiles para Hyprland en Arch Linux. La barra, el notch y los ajustes están hechos con Quickshell.
+Mi escritorio para Arch Linux con Hyprland y Quickshell. Uso Grid para repartir las ventanas. Con tres queda una grande a la izquierda y dos a la derecha. Al abrir la cuarta se arma una cuadrícula de 2 × 2.
 
-Quería tener el editor de un lado y poder abrir un par de terminales del otro sin acomodar las ventanas a mano. Por eso dejé **Master** como distribución inicial. Abrí primero el editor y después las terminales. El editor se queda a la izquierda y las terminales se van apilando a la derecha.
+![Escritorio con el calendario abierto](media/overview.jpg)
 
-[![Escritorio de ambar con el fondo del puente y el notch abierto](ambar/media/overview.jpg)](ambar/media/ambar.mp4)
+Desde el reloj manejo la música, el calendario y el volumen. Al pausar la música desaparecen las barras de CAVA. Para cambiar el fondo uso **Super + P** y dejo que la paleta siga los colores de la imagen.
 
-El reloj es la parte de la barra que más cosas hace. Un clic abre el notch, el botón del medio pausa la música y la rueda cambia el volumen. Si hacés clic derecho, vas directo a los fondos. Al abrir el notch, las ventanas quedan donde estaban.
+## Los laterales
 
-## El tema
+A la izquierda tengo un bloc para copiar algo rápido y una superficie para dibujar. A la derecha puedo revisar procesos y aplicaciones de inicio. Los dos paneles toman el color del escritorio.
 
-Dejé el puente como fondo inicial. Si querés probar los otros tres, abrí la galería con **Super + P**. También podés guardar tus imágenes en `~/Pictures/Wallpapers/`.
+![Vista del panel de notas en Qt con el fondo del puente](media/notepad.png)
 
-| [Bridge](ambar/ambar/bridge.webp) | [Dahlias](ambar/ambar/dahlias.webp) | [Ink](ambar/ambar/ink.webp) | [Crimson](ambar/ambar/crimson.webp) |
-| --- | --- | --- | --- |
-| ![Puente de noche](ambar/ambar/bridge.webp) | ![Dalias rojas](ambar/ambar/dahlias.webp) | ![Retrato en blanco y negro](ambar/ambar/ink.webp) | ![Ilustración sobre fondo rojo](ambar/ambar/crimson.webp) |
-
-Por defecto, los colores cambian con el fondo. Si te gustó cómo quedó una combinación y querés conservarla, abrí los ajustes con **Super + coma** y elegí una [paleta](ambar/docs/es/palettes.md) en la página **8**. Kitty, Dolphin y Fastfetch usan esos colores también.
-
-En la página **9** podés cambiar una sola cosa. Por ejemplo, para dejar el borde de la ventana activa de un violeta liso, poné `#bc94ff` en **Focused border** y **Gradient end**. Guardá con **Ctrl + S**. Si después te arrepentís, la **A** de cada fila vuelve a tomar el color de la paleta.
-
-| [Ajustes de color](ambar/docs/es/customize.md#detalles) | [Menú de sesión](ambar/docs/es/desktop.md#sesión) |
-| --- | --- |
-| ![Colores individuales de bordes, reloj y lanzador](ambar/media/details.jpg) | ![Opciones para bloquear, salir, reiniciar o apagar](ambar/media/session.jpg) |
+El bloc mantiene el texto al cerrar el panel. Si vas a reiniciar la shell, copialo antes.
 
 ## Instalación
 
-Esta primera versión, `1.0.0`, usa la configuración en Lua de Hyprland. La referencia es Hyprland 0.57.2 y Quickshell 0.3.2. La barra aparece en la pantalla principal y el teclado arranca en `us`.
-
-Antes de instalar, guardá una copia de tus dotfiles y asegurate de que podés entrar por una consola de texto. El instalador reemplaza `~/.config/hypr/hyprland.lua`, gestiona `~/.config/ambar/` y puede modificar la configuración de Bash, Kitty y los editores. [Acá está la lista de archivos](ambar/docs/es/install.md#archivos-y-copias).
+En Arch actualizado, desde tu usuario habitual, revisá primero [los paquetes](packages.txt) y [el instalador](install.py).
 
 ```bash
 git clone https://github.com/lmbkus/AmbarShell.git
-cd AmbarShell/ambar
+cd AmbarShell
+bash install.sh --deps-only
+bash install.sh --check
+bash install.sh --files-only
 ```
 
-Si ya tenés las dependencias, corré `bash install.sh --check` para revisar el plan. Si querés probar la instalación y la vuelta atrás en una carpeta temporal, usá `python3 tests/simulate.py`.
+La instalación completa reemplaza la configuración de Hyprland. Si ya tenés Ambar, leé [cómo conservar tu configuración y volver atrás](docs/es/README.md).
 
-Para instalar, guardá lo que tengas abierto, salí de Hyprland y volvé a la carpeta donde está `install.sh` desde la consola. Elegí **una** opción y ejecutala con tu usuario habitual.
+## Atajos
 
-| Si ya tenés los paquetes | Si te faltan [paquetes](ambar/packages.txt) y tenés Arch al día |
+| Teclas | Acción |
 | --- | --- |
-| `bash install.sh --files-only` | `bash install.sh --packages` |
+| Super + D | Aplicaciones |
+| Super + , | Ajustes |
+| Super + Tab | Cambiar distribución |
+| Super + Alt + ← | Notepad y Paint |
+| Super + Alt + → | Activity |
+| Super + Y | Reproductor |
+| Super + F7 | Calendario |
+| Super + X | Bloquear sesión |
 
-Anotá la ruta que aparece junto a **Backup**. Después elegí Hyprland al iniciar sesión o ejecutá `start-hyprland` desde la consola. Si algo falla, acá tenés [cómo recuperar tu configuración](ambar/docs/es/install.md#restaurar).
-
-## Una vez adentro
-
-Si te olvidás de algún atajo, **Super + F1** abre un buscador. Super es la tecla de Windows.
-
-| Atajo | Acción |
-| --- | --- |
-| Super + Enter | Abrir Kitty |
-| Super + D | Buscar una aplicación |
-| Super + O | Abrir Dolphin |
-| Super + Tab | Cambiar entre Master, Dwindle y Monocle en este espacio |
-| Super + Shift + A | Abrir o cerrar el notch |
-| Super + Shift + N | Ver las notificaciones |
-| Super + Alt + V | Empezar o guardar una nota de voz |
-| Super + Shift + R | Grabar la pantalla o una región |
-| Super + Escape | Abrir el menú de sesión |
-
-Las notas de voz quedan en `~/Music/Voice Notes/` y podés abrir esa carpeta con **Super + Alt + Shift + V**.
-
-En la bandeja de notificaciones, **Dismiss** conserva el historial. Para vaciarlo también, elegí **Clear all → Confirm**.
-
-## Pantalla de inicio de sesión
-
-![Tema de SDDM con las dalias rojas y el campo de contraseña](ambar/media/login.jpg)
-
-Para SDDM dejé las flores fijas, así que podés cambiar el fondo del escritorio sin tocar la pantalla de inicio. El tema es opcional y se instala aparte. [Acá podés probarlo antes de activarlo](ambar/docs/es/sddm.md#probar-sin-activar). Para bloquear una sesión abierta usá **Super + X**.
-
-Las capturas y el video se hicieron con los componentes QML y datos de ejemplo. [Pruebas de esta versión y qué falta comprobar en una sesión real](ambar/docs/es/releases/1.0.0-checks.md).
-
-[Manual](ambar/docs/es/README.md) · [Todos los atajos](ambar/docs/es/shortcuts.md) · [Problemas frecuentes](ambar/docs/es/troubleshooting.md) · [Contribuir](ambar/CONTRIBUTING.es.md) · [Cambios](ambar/CHANGELOG.es.md) · [@lmbkus](https://github.com/lmbkus)
+[Todos los atajos](ambar/shortcuts.txt) · [Cambios](CHANGELOG.md) · [Créditos](CREDITS.md)
