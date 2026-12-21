@@ -1726,5 +1726,149 @@
       "coral": "#f28d76",
       "muted": "#6b744c"
     }
+  },
+  "Nord": {
+    "group": "Classics",
+    "colors": {
+      "bg": "#2e3440",
+      "panel": "#3b4252",
+      "line": "#4c566a",
+      "fg": "#eceff4",
+      "soft": "#d8dee9",
+      "dim": "#aebbd0",
+      "amber": "#88c0d0",
+      "ember": "#81a1c1",
+      "peach": "#b5e3ed",
+      "green": "#a3be8c",
+      "gold": "#ebcb8b",
+      "coral": "#e89199",
+      "muted": "#77849c"
+    }
+  },
+  "Gruvbox": {
+    "group": "Classics",
+    "colors": {
+      "bg": "#282828",
+      "panel": "#3c3836",
+      "line": "#504945",
+      "fg": "#ebdbb2",
+      "soft": "#d5c4a1",
+      "dim": "#bdae93",
+      "amber": "#fabd2f",
+      "ember": "#fe8019",
+      "peach": "#f4d78c",
+      "green": "#b8bb26",
+      "gold": "#fabd2f",
+      "coral": "#fb4934",
+      "muted": "#928374"
+    }
+  },
+  "Mocha": {
+    "group": "Classics",
+    "colors": {
+      "bg": "#1e1e2e",
+      "panel": "#313244",
+      "line": "#45475a",
+      "fg": "#cdd6f4",
+      "soft": "#bac2de",
+      "dim": "#a6adc8",
+      "amber": "#cba6f7",
+      "ember": "#f5c2e7",
+      "peach": "#f2cdcd",
+      "green": "#a6e3a1",
+      "gold": "#f9e2af",
+      "coral": "#f38ba8",
+      "muted": "#7f849c"
+    }
+  },
+  "Dracula": {
+    "group": "Classics",
+    "colors": {
+      "bg": "#282a36",
+      "panel": "#343746",
+      "line": "#44475a",
+      "fg": "#f8f8f2",
+      "soft": "#e4e4ef",
+      "dim": "#afb4cc",
+      "amber": "#bd93f9",
+      "ember": "#ff79c6",
+      "peach": "#d9b8ff",
+      "green": "#50fa7b",
+      "gold": "#f1fa8c",
+      "coral": "#ff6e6e",
+      "muted": "#7982a5"
+    }
+  },
+  "Everforest": {
+    "group": "Classics",
+    "colors": {
+      "bg": "#232a2e",
+      "panel": "#2d353b",
+      "line": "#414b50",
+      "fg": "#d3c6aa",
+      "soft": "#c4cba8",
+      "dim": "#a9b2a3",
+      "amber": "#a7c080",
+      "ember": "#83c092",
+      "peach": "#d4dba0",
+      "green": "#a7c080",
+      "gold": "#dbbc7f",
+      "coral": "#e67e80",
+      "muted": "#859289"
+    }
+  },
+  "Rosé Pine": {
+    "group": "Classics",
+    "colors": {
+      "bg": "#191724",
+      "panel": "#26233a",
+      "line": "#403d52",
+      "fg": "#e0def4",
+      "soft": "#d6d2e8",
+      "dim": "#a5a1bc",
+      "amber": "#ebbcba",
+      "ember": "#c4a7e7",
+      "peach": "#f2d0cd",
+      "green": "#9ccfd8",
+      "gold": "#f6c177",
+      "coral": "#eb6f92",
+      "muted": "#77738f"
+    }
+  },
+  "Kanagawa": {
+    "group": "Classics",
+    "colors": {
+      "bg": "#1f1f28",
+      "panel": "#2a2a37",
+      "line": "#414150",
+      "fg": "#dcd7ba",
+      "soft": "#c8c0a3",
+      "dim": "#a6a39c",
+      "amber": "#7e9cd8",
+      "ember": "#957fb8",
+      "peach": "#b6c9eb",
+      "green": "#98bb6c",
+      "gold": "#e6c384",
+      "coral": "#e46876",
+      "muted": "#757587"
+    }
+  },
+  "AMOLED": {
+    "group": "Classics",
+    "colors": {
+      "bg": "#000000",
+      "panel": "#101010",
+      "line": "#303030",
+      "fg": "#f5f5f5",
+      "soft": "#e2e2e2",
+      "dim": "#a6a6a6",
+      "amber": "#eeeeee",
+      "ember": "#a3a3a3",
+      "peach": "#ffffff",
+      "green": "#90d9ae",
+      "gold": "#ebce82",
+      "coral": "#ff8c94",
+      "muted": "#666666"
+    }
   }
 }
