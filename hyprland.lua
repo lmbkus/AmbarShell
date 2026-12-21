@@ -147,7 +147,7 @@ key("Return",d.exec_cmd("umask 077 && exec kitty"))
 key("CTRL + Return",d.exec_cmd('umask 077 && exec foot -c "${XDG_CONFIG_HOME:-$HOME/.config}/ambar/active/foot.ini"'))
 for k,v in pairs({
     ["ALT + N"]="studio 0",["ALT + B"]="studio 1",["ALT + J"]="studio 2",
-    ["SHIFT + A"]="toggle 5",["SHIFT + N"]="toggle 4",comma="settings",
+    ["ALT + Left"]="side 1",["SHIFT + A"]="toggle 5",["SHIFT + N"]="toggle 4",comma="settings",
     Y="toggle 1",P="toggle 2",["SHIFT + P"]="toggle 2",F7="toggle 3",["SHIFT + B"]="bar"
 }) do key(k,d.exec_cmd(ipc..v.." || notify-send Ambar 'Press Super + Alt + A to restart Ambar'")) end
 for k,v in pairs({
