@@ -1,54 +1,52 @@
-# Ambar
+# AmbarShell
 
-**Arch Linux · Hyprland · Quickshell** &nbsp; [Español](README.md) · [Setup guide](docs/README.md) · [Keybindings](ambar/shortcuts.txt) · [Watch the demo](ambar/media/ambar.mp4)
+**Arch Linux · Hyprland · Quickshell**
 
-![Ambar desktop with the calendar open](media/overview.jpg)
+[Español](README.md) · [Documentation](docs/README.md) · [Keybindings](ambar/shortcuts.txt) · [Demo](ambar/media/ambar.mp4)
 
-On a 1024 × 768 screen, every permanent panel takes up space. I put playback, the calendar and quick controls behind the clock at the top and kept the edges for tools I only need occasionally.
+![AmbarShell](media/overview.jpg)
 
-My usual setup is an editor and two terminals. **Grid** keeps the editor on the left and stacks the terminals on the right. Opening a fourth window gives each one a quarter of the screen. **Super + Tab** cycles through Master, Dwindle and Monocle as well.
+AmbarShell is a desktop shell for Hyprland, built with Quickshell.
 
-## Around the desktop
+## Features
 
-| Action | Shortcut |
-| --- | --- |
-| Open a terminal or find an app | **Super + Enter** or **Super + D** |
-| See what's playing | **Super + Y** |
-| Open the calendar | **Super + F7** |
-| Jot something down or sketch | **Super + Alt + ←** |
-| Pick a wallpaper | **Super + P** |
-| Choose a palette or adjust window borders | **Super + ,** |
-| Look up a shortcut | **Super + F1** |
+- Interactive notch with media, calendar and quick controls.
+- Side panels with Notepad, Paint and Activity.
+- Grid, Master, Dwindle and Monocle window layouts.
+- Dynamic palettes, wallpapers and appearance settings.
+- Notification center and system controls.
 
-The scratchpad on the left keeps your text in memory while the shell is running. You can switch to Paint, close the panel and come back to your notes. Use the copy button before signing out if you want to keep them.
+![Notepad](media/notepad.png)
 
-[![Scratchpad preview with the Bridge palette](media/notepad.png)](media/notepad.png)
+## Installation
 
-Both panels follow the active palette. Let it change with the wallpaper or pick a fixed palette in Settings. Ambar comes with four backgrounds.
-
-| [Bridge](ambar/bridge.webp) | [Dahlias](ambar/dahlias.webp) | [Ink](ambar/ink.webp) | [Crimson](ambar/crimson.webp) |
-| --- | --- | --- | --- |
-| ![Bridge at night](ambar/bridge.webp) | ![Red dahlias](ambar/dahlias.webp) | ![Monochrome portrait](ambar/ink.webp) | ![Illustration on red](ambar/crimson.webp) |
-
-## Installing on Arch Linux
-
-**Back up your dotfiles first.** A full install replaces your Hyprland configuration and edits files for Bash, Kitty, Vim and Neovim. If you already use Ambar and want to keep your Lua configuration, follow the [upgrade and recovery guide](docs/README.md).
-
-Start with an up-to-date Arch system and Git installed. Run these commands as your regular user.
+Requires an up-to-date Arch Linux system and Git. **Back up your dotfiles before installing.**
 
 ```bash
 git clone https://github.com/lmbkus/AmbarShell.git
 cd AmbarShell
 bash install.sh --deps-only
 bash install.sh --check
-```
-
-The first installer command installs missing [packages](packages.txt). The second lists the files that would change. Once the check passes and you've reviewed the list, run the installation.
-
-```bash
 bash install.sh --files-only
 ```
 
-Keep the backup path, sign out and select Hyprland. The [floral SDDM theme](docs/sddm.md) is optional and installed separately. Use **Super + X** to lock a running session.
+Review the files that will be replaced before confirming. Keep the backup path, sign out and select Hyprland.
+
+## Keybindings
+
+| Action | Shortcut |
+| --- | --- |
+| Terminal | Super + Enter |
+| Applications | Super + D |
+| Notch | Super + Shift + A |
+| Notepad / Paint | Super + Alt + → |
+| Activity | Super + Alt + ← |
+| Wallpapers | Super + P |
+| Settings | Super + , |
+| Help | Super + F1 |
+
+## Documentation
+
+[Installation, upgrades and recovery](docs/README.md) · [Optional SDDM](docs/sddm.md) · [Dependencies](packages.txt)
 
 [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Credits](CREDITS.md)
