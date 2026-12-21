@@ -4,11 +4,11 @@ Hyprland + Quickshell · Arch Linux
 
 [English](README.en.md) / [Video](ambar/media/ambar.mp4)
 
-![Desktop](media/overview.jpg)
+![Desktop](https://raw.githubusercontent.com/lmbkus/AmbarShell/c74f32feb18629369952a295d2d979cecac0561a/media/overview.jpg)
 
-![Notepad](media/notepad.png)
+![Notepad](https://raw.githubusercontent.com/lmbkus/AmbarShell/c74f32feb18629369952a295d2d979cecac0561a/media/notepad.png)
 
-![Activity](media/activity.jpg)
+![Activity](https://raw.githubusercontent.com/lmbkus/AmbarShell/c74f32feb18629369952a295d2d979cecac0561a/media/activity.jpg)
 
 ## Instalación
 
