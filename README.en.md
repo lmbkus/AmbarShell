@@ -1,52 +1,48 @@
 # AmbarShell
 
-**Arch Linux · Hyprland · Quickshell**
+[Español](README.md) · [Demo](ambar/media/ambar.mp4)
 
-[Español](README.md) · [Documentation](docs/README.md) · [Keybindings](ambar/shortcuts.txt) · [Demo](ambar/media/ambar.mp4)
+Hyprland configuration for Arch Linux with a shell built in Quickshell.
 
-![AmbarShell](media/overview.jpg)
+![Desktop](media/overview.jpg)
 
-AmbarShell is a desktop shell for Hyprland, built with Quickshell.
+The notch brings together media playback, the calendar and system controls. The side panels include a scratchpad, Paint and Activity. Window layouts can be switched between Grid, Master, Dwindle and Monocle, and the color palette can follow the wallpaper.
 
-## Features
-
-- Interactive notch with media, calendar and quick controls.
-- Side panels with Notepad, Paint and Activity.
-- Grid, Master, Dwindle and Monocle window layouts.
-- Dynamic palettes, wallpapers and appearance settings.
-- Notification center and system controls.
-
-![Notepad](media/notepad.png)
+![Scratchpad](media/notepad.png)
 
 ## Installation
 
-Requires an up-to-date Arch Linux system and Git. **Back up your dotfiles before installing.**
+On an up-to-date Arch Linux system with Git installed:
 
 ```bash
 git clone https://github.com/lmbkus/AmbarShell.git
 cd AmbarShell
 bash install.sh --deps-only
 bash install.sh --check
+```
+
+The installer replaces the Hyprland configuration and other dotfiles. Back them up and review the list before continuing.
+
+```bash
 bash install.sh --files-only
 ```
 
-Review the files that will be replaced before confirming. Keep the backup path, sign out and select Hyprland.
+Keep the backup path and log back into Hyprland.
 
 ## Keybindings
 
-| Action | Shortcut |
+| Keys | Action |
 | --- | --- |
-| Terminal | Super + Enter |
-| Applications | Super + D |
-| Notch | Super + Shift + A |
-| Notepad / Paint | Super + Alt + → |
-| Activity | Super + Alt + ← |
-| Wallpapers | Super + P |
-| Settings | Super + , |
-| Help | Super + F1 |
+| Super + Enter | Terminal |
+| Super + D | Applications |
+| Super + Shift + A | Notch |
+| Super + Tab | Window layout |
+| Super + Alt + → | Notepad / Paint |
+| Super + Alt + ← | Activity |
+| Super + P | Wallpapers |
+| Super + , | Settings |
+| Super + F1 | Help |
 
-## Documentation
-
-[Installation, upgrades and recovery](docs/README.md) · [Optional SDDM](docs/sddm.md) · [Dependencies](packages.txt)
+[All keybindings](ambar/shortcuts.txt) · [Setup and recovery](docs/README.md) · [SDDM](docs/sddm.md) · [Dependencies](packages.txt)
 
 [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Credits](CREDITS.md)
