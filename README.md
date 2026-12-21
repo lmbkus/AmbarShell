@@ -1,6 +1,6 @@
 # Ambar
 
-**Arch Linux · Hyprland · Quickshell** &nbsp; [English](README.en.md) · [Guía de instalación](docs/es/README.md) · [Atajos](ambar/shortcuts.txt)
+**Arch Linux · Hyprland · Quickshell** &nbsp; [English](README.en.md) · [Guía de instalación](docs/es/README.md) · [Atajos](ambar/shortcuts.txt) · [Ver la demostración](ambar/media/ambar.mp4)
 
 ![Escritorio de Ambar con el calendario abierto](media/overview.jpg)
 
@@ -16,7 +16,6 @@ Cuando programo, abro el editor y dos terminales. **Grid** deja el editor a la i
 | Ver qué está sonando | **Super + Y** |
 | Consultar el calendario | **Super + F7** |
 | Anotar algo o dibujar | **Super + Alt + ←** |
-| Revisar procesos y aplicaciones de inicio | **Super + Alt + →** |
 | Cambiar el fondo | **Super + P** |
 | Elegir una paleta o ajustar los bordes | **Super + ,** |
 | Buscar un atajo | **Super + F1** |

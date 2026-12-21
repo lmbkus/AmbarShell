@@ -10,7 +10,6 @@ Ctrl + Left               Add or remove sudo in Bash
 Alt + B                   Move back one word in Bash
 Super + U                 Show or hide the local IP
 Super + Alt + Left        Notepad and Paint
-Super + Alt + Right       Toggle Activity
 Super + Shift + B         Show or hide the bar
 Super + F1                Search all shortcuts
 Super + F2                Toggle quick notes
