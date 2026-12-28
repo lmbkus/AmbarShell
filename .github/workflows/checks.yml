@@ -1,4 +1,4 @@
-name: Checks
+name: Ambar
 
 on:
   push:
@@ -10,32 +10,20 @@ permissions:
 
 jobs:
   desktop:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 15
-    env:
-      PYTHONPATH: ${{ github.workspace }}/ambar
-      QT_QPA_PLATFORM: offscreen
-      QT_QUICK_BACKEND: software
+    runs-on: ubuntu-latest
+    container: archlinux:base
+    timeout-minutes: 20
     steps:
+      - name: Herramientas de prueba
+        run: >-
+          pacman -Syu --noconfirm --needed git lua python python-pillow ffmpeg
+          qt6-declarative qt6-tools qt6-imageformats qt6-svg qt6-multimedia-ffmpeg
+          quickshell inter-font ttf-jetbrains-mono noto-fonts-emoji
+          diffutils unzip
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - name: Install test dependencies
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y lua5.4 libegl1 libgl1 libxkbcommon0 python3-venv ffmpeg
-          python3 -m venv .venv
-          .venv/bin/pip install Pillow "PySide6-Essentials>=6.9,<7"
-      - name: Check Bash, Lua and Python
-        run: |
-          bash -n install.sh
-          bash -n ambar/prompt.bash
-          bash -n ambar/menu.bash
-          luac5.4 -p hyprland.lua
-          luac5.4 -p ambar/init.lua
-          lua5.4 ambar/tests/layout.lua
-          .venv/bin/python -m compileall -q ambar install.py
-      - name: Run installer and release tests
-        run: .venv/bin/python -B -m unittest discover -v -s tests
-      - name: Run desktop and offscreen tests
-        run: .venv/bin/python -B -m unittest discover -v -s ambar/tests
+      - name: Comprobar la shell
+        run: bash scripts/verificar.sh
+      - name: Verificar el paquete de instalación
+        run: bash scripts/portable.sh && unzip -tq Ambar.zip && bash Ambar.run --verify

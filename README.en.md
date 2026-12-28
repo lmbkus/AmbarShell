@@ -1,40 +1,22 @@
 # AmbarShell
 
-Hyprland + Quickshell · Arch Linux
+A Hyprland desktop built with Quickshell for Arch Linux. The default profile uses the Ash palette, Alexandre Cabanel’s *The Fallen Angel*, a stacked clock, a calendar and a CAVA audio visualizer.
 
-[Español](README.md) / [Video](ambar/media/ambar.mp4)
-
-![Desktop](https://raw.githubusercontent.com/lmbkus/AmbarShell/c74f32feb18629369952a295d2d979cecac0561a/media/overview.jpg)
-
-![Notepad](https://raw.githubusercontent.com/lmbkus/AmbarShell/c74f32feb18629369952a295d2d979cecac0561a/media/notepad.png)
-
-![Activity](https://raw.githubusercontent.com/lmbkus/AmbarShell/c74f32feb18629369952a295d2d979cecac0561a/media/activity.jpg)
+![AmbarShell desktop](docs/diseno/escritorio.jpg)
 
 ## Installation
 
-```sh
-git clone https://github.com/lmbkus/AmbarShell.git
+Run these commands as a regular user with sudo access from a TTY or another desktop session.
+
+```bash
+sudo pacman -Syu --needed git
+git clone --depth 1 https://github.com/lmbkus/AmbarShell.git
 cd AmbarShell
-bash install.sh --deps-only
-bash install.sh --check
+bash Instalar.sh --packages
 ```
 
-Back up your dotfiles before continuing.
+The installer uses Pacman to install [dependencies](portable/packages.txt). It checks Hyprland and Quickshell, asks for confirmation before replacing an existing Hyprland configuration and creates a backup. Select Hyprland in the login manager or run `start-hyprland` from a TTY.
 
-```sh
-bash install.sh --files-only
-```
+Press **Super + R** to launch apps, **Super + ,** for settings and **Super + F1** for the full shortcut list. Open the dashboard with **Super + Shift + A**.
 
-Log out and back into Hyprland.
-
-## Keybindings
-
-- `Super + D` — Applications
-- `Super + Shift + A` — Notch
-- `Super + Alt + →` — Notepad / Paint
-- `Super + Alt + ←` — Activity
-- `Super + P` — Wallpapers
-- `Super + ,` — Settings
-- `Super + F1` — Help
-
-[All keybindings](ambar/shortcuts.txt) / [Documentation](docs/README.md) / [SDDM](docs/sddm.md) / [Credits](CREDITS.md)
+[Gallery](README.md#capturas) · [Keyboard shortcuts](fuentes/ambar/shortcuts.txt) · [Credits](CREDITS.md)

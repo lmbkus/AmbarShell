@@ -1,9 +1,11 @@
-# Ambar
+# Créditos
 
-[lmbkus](https://github.com/lmbkus) · [Hyprland](https://hyprland.org/) · [Quickshell](https://quickshell.org/) · [CAVA](https://github.com/karlstav/cava)
+**AmbarShell** · [lmbkus](https://github.com/lmbkus)
 
-Iconos / Icons · [Lucide](https://lucide.dev/) · [License](https://github.com/lucide-icons/lucide/blob/main/LICENSE)
+- Escritorio y compositor · [Quickshell](https://quickshell.org/) y [Hyprland](https://hyprland.org/)
+- Visualización de audio · [CAVA](https://github.com/karlstav/cava)
+- Fondo inicial · *El ángel caído*, Alexandre Cabanel, 1847
+- Iconografía · [Lucide](https://lucide.dev/) · [Licencia](https://github.com/lucide-icons/lucide/blob/main/LICENSE)
+- Tipografías incluidas · [Clarity City](fuentes/ambar/ui/fonts/clarity-city/OFL.txt) y [Bebas Neue](fuentes/ambar/ui/fonts/bebas-neue/OFL.txt)
 
-Las imágenes y fuentes pertenecen a sus respectivos autores. Las capturas son ilustrativas.
-
-Images and fonts belong to their respective creators. Screenshots illustrate the desktop.
+Las imágenes y tipografías pertenecen a sus respectivos autores.

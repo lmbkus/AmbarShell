@@ -1,0 +1,118 @@
+Super + Enter                Open Kitty
+Super + Ctrl + Enter         Open Foot
+Super + R                    Find an application
+Super + ,                    Open Ambar Settings
+Super + Shift + A            Toggle the notch dashboard
+Super + Shift + N            Toggle notifications
+Super + Alt + Left           Toggle Notepad and Paint
+Super + Alt + Right          Toggle Activity
+Super + G                    Show screen recording controls
+Super + P                    Open the wallpaper gallery
+Super + Shift + B            Show or hide the bar
+Super + F1                   View keyboard shortcuts
+Super + B                    Open the browser
+Super + E                    Open the editor
+Super + O                    Open the file manager
+Super + I                    Manage network connections
+Super + X                    Open session actions
+Super + Alt + R              Stop and save recording
+Super + Ctrl + Shift + R     Open saved recordings
+Super + F6                   Pick and copy a screen color
+Super + Alt + Shift + P      Select a random wallpaper
+Super + Ctrl + P             Restore the default wallpaper
+Super + Alt + P              Open the wallpaper folder
+Super + [                    Previous wallpaper
+Super + ]                    Next wallpaper
+Super + U                    Show or hide the local IP
+Super + Ctrl + R             Reload Hyprland
+Super + Ctrl + Q             Choose Log out in session actions
+Super + Shift + S            Capture a region
+Super + Shift + D            Toggle Do Not Disturb
+Super + Shift + O            Open the screenshots folder
+Super + Shift + E            Edit Hyprland configuration
+Super + Shift + X            Open sound settings
+Super + Alt + O              Choose speakers or headphones
+Super + Alt + I              Choose a microphone
+Super + Alt + M              Mute or unmute the microphone
+Super + Alt + A              Restart Ambar
+Print                        Capture the desktop
+Alt + Print                  Capture the focused window
+Alt + Tab                    Focus the next window
+Alt + Shift + Tab            Focus the previous window
+Super + W                    Close the focused window
+Super + F                    Toggle fullscreen
+Super + Ctrl + M             Toggle maximization
+Super + T                    Toggle floating
+Super + C                    Float and center or tile the window
+Super + V                    Pin the focused floating window
+Super + Shift + Enter        Swap with Master or toggle Dwindle split
+Super + N                    Restore a 50/50 split in Master or Dwindle
+Super + grave                Return to the previous workspace
+Super + M                    Park the focused window
+Super + Shift + M            Retrieve a parked window
+Super + 1                    Go to workspace 1
+Super + Shift + 1            Move the window to workspace 1 and follow
+Super + Alt + 1              Send the window to workspace 1
+Super + 2                    Go to workspace 2
+Super + Shift + 2            Move the window to workspace 2 and follow
+Super + Alt + 2              Send the window to workspace 2
+Super + 3                    Go to workspace 3
+Super + Shift + 3            Move the window to workspace 3 and follow
+Super + Alt + 3              Send the window to workspace 3
+Super + 4                    Go to workspace 4
+Super + Shift + 4            Move the window to workspace 4 and follow
+Super + Alt + 4              Send the window to workspace 4
+Super + 5                    Go to workspace 5
+Super + Shift + 5            Move the window to workspace 5 and follow
+Super + Alt + 5              Send the window to workspace 5
+Super + 6                    Go to workspace 6
+Super + Shift + 6            Move the window to workspace 6 and follow
+Super + Alt + 6              Send the window to workspace 6
+Super + 7                    Go to workspace 7
+Super + Shift + 7            Move the window to workspace 7 and follow
+Super + Alt + 7              Send the window to workspace 7
+Super + 8                    Go to workspace 8
+Super + Shift + 8            Move the window to workspace 8 and follow
+Super + Alt + 8              Send the window to workspace 8
+Super + 9                    Go to workspace 9
+Super + Shift + 9            Move the window to workspace 9 and follow
+Super + Alt + 9              Send the window to workspace 9
+Super + H                    Focus left
+Super + Shift + H            Move the window left
+Super + Ctrl + H             Resize the window left
+Super + J                    Focus down
+Super + Shift + J            Move the window down
+Super + Ctrl + J             Resize the window down
+Super + K                    Focus up
+Super + Shift + K            Move the window up
+Super + Ctrl + K             Resize the window up
+Super + L                    Focus right
+Super + Shift + L            Move the window right
+Super + Ctrl + L             Resize the window right
+Super + Left                 Go to the previous workspace
+Super + Shift + Left         Move the window to the previous workspace
+Super + Ctrl + Left          Go to the previous occupied workspace
+Super + Wheel up             Scroll to the previous occupied workspace
+Super + Right                Go to the next workspace
+Super + Shift + Right        Move the window to the next workspace
+Super + Ctrl + Right         Go to the next occupied workspace
+Super + Wheel down           Scroll to the next occupied workspace
+Super + Left click           Drag a window
+Super + Right click          Resize a window
+Super + Ctrl + T             Tile the focused window in the default layout
+Super + Tab                  Next tiling layout
+Super + Shift + Tab          Previous tiling layout
+Super + Ctrl + G             Cycle workspace gaps
+Super + Z                    Toggle a scratch terminal
+Super + F2                   Toggle quick notes
+Super + F3                   Toggle the system monitor
+XF86AudioRaiseVolume         Increase volume
+XF86AudioLowerVolume         Decrease volume
+XF86AudioMute                Mute or unmute speakers
+XF86AudioMicMute             Mute or unmute the microphone
+XF86MonBrightnessUp          Increase screen brightness
+XF86MonBrightnessDown        Decrease screen brightness
+XF86AudioPlay                Play or pause
+XF86AudioPause               Play or pause
+XF86AudioPrev                Previous track
+XF86AudioNext                Next track
